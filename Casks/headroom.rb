@@ -7,7 +7,7 @@ cask "headroom" do
   desc "Claude Code usage (5h session + 7d week %) live in the menu bar"
   homepage "https://headroom.walls.sh/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Headroom.app"
 end
